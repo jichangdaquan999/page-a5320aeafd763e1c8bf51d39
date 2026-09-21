@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xmcfm.cn/sitemap.xml

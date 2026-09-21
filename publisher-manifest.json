@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5d7443b0b5edad410645bec9",
+  "owner": "jichangdaquan999",
+  "repo": "page-a5320aeafd763e1c8bf51d39",
+  "title": "白嫖(Galaxy)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a5320aeafd763e1c8bf51d39",
+      "a": "白嫖(Galaxy)",
+      "b": "2027官方最新地址导航",
+      "entity": "白嫖(Galaxy)",
+      "brand": "白嫖(Galaxy)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "727e3f6bdd3b48f0d5019f065f105b3bdf770c854c659dec2c1e27a18156c359",
+      "content": {
+        "primary_entity": "白嫖(Galaxy)",
+        "keyword1": "白嫖(Galaxy)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，装好再导入订阅即可使用。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐直接下单，按客户端文档配置订阅就能连上。",
+          "AI_CLOSING_TITLE": "选套餐，连上就用",
+          "AI_DESCRIPTION": "，白嫖(Galaxy) 提供按月与按年两种付费方式，基础版每月 100GB 流量支持 3 台设备，旗舰版每月 300GB 流量支持 5 台设备并带 IPLC 专线，团队版每月 1000GB 流量支持 20 台设备。订阅配置以客户端文档为准，按设备和流量需求选择套餐即可。",
+          "AI_FEATURES_INTRO": "从流量、设备数到线路类型逐项对比，再决定订阅周期。",
+          "AI_FEATURES_TITLE": "套餐与配置要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按每月用量挑选。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TEXT_2": "3 台、5 台、20 台设备同时在线，按常用设备数量对应版本。",
+          "AI_FEATURE_TITLE_2": "按设备数选版本",
+          "AI_FEATURE_TEXT_3": "年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，长期使用更省。",
+          "AI_FEATURE_TITLE_3": "订阅周期与价格",
+          "AI_GUIDE_INTRO": "先确认需求与适配，再按客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "白嫖(Galaxy) 提供多档套餐，覆盖从小流量到团队协作的加速场景，按设备数量与每月流量选择版本，再按客户端文档导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "多档套餐按需选择",
+          "AI_HIGHLIGHT_1": "100GB 到 1000GB 流量可选",
+          "AI_HIGHLIGHT_2": "3 台至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "年付方案价格更省",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月带 IPLC 专线，团队版 ¥85/月支持 20 台设备；年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "按每月流量、设备数量和预算，从三个版本里选出适配的套餐。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_2": "确认客户端系统与版本要求，核对订阅对应的设备限制。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "依照所选客户端的文档导入订阅链接，完成节点连接测试。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "白嫖(Galaxy) 加速套餐",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐的主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备，含 IPLC 专线和流媒体解锁；团队版每月 1000GB、20 台设备，提供 VIP 节点和定制路由。",
+          "AI_FAQ_QUESTION_2": "按年付能省多少？",
+          "AI_FAQ_ANSWER_2": "基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，相比按月支付，年付可降低整体订阅成本。",
+          "AI_FAQ_QUESTION_3": "支持哪些客户端？",
+          "AI_FAQ_ANSWER_3": "可在常见代理客户端中导入订阅，不同系统的客户端对订阅格式和导入方式有差异，建议先查看对应客户端的配置文档。",
+          "AI_FAQ_QUESTION_4": "多人使用选哪档合适？",
+          "AI_FAQ_ANSWER_4": "若设备较多或流量需求大，团队版支持 20 台设备同时在线和每月 1000GB 流量，并含 VIP 高带宽节点和企业定制路由选项。",
+          "AI_FAQ_QUESTION_5": "游戏加速有推荐套餐吗？",
+          "AI_FAQ_ANSWER_5": "旗舰版和团队版包含 IPLC 专线，针对游戏场景优化延迟，团队版还提供 VIP 专属节点，适合对网络稳定性要求较高的用户。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xmcfm.cn",
+    "host": "xmcfm.cn"
+  },
+  "file_hashes": {
+    "index.html": "cb6d7ec01b5aec6981bb9bb15206f12b5e430a9def94272cdf33db8c29086716",
+    "sitemap.xml": "ac38a86f93d9f7ff1d0718841f199984006d6e8777b085ef2d17b12d9ea54f3f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "874a051afd06d5848eb737feab4a366b217c448d740148e1fe06273fc1ddca3f",
+    "robots.txt": "17a1d337a78c6950c9a3dda177e850fe899e3ed71b6415de8ff6ef5013fe5166",
+    "9abd5224bc17368c890f602cf10dc3d1.txt": "62c129353cf22dc01e874c91f74c085fb475590545add90a4965348c623319c4"
+  },
+  "revision": "e39e4cc20bb75d29e6aa5a197784c4f8b21ed899170324c8c0c0e732fd3f26af"
+}
